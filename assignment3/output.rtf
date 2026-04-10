@@ -1,0 +1,70 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2709
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 Helvetica;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\pard\tx720\tx1440\tx2160\tx2880\tx3600\tx4320\tx5040\tx5760\tx6480\tx7200\tx7920\tx8640\pardirnatural\partightenfactor0
+
+\f0\fs24 \cf0 ==2251375== Memcheck, a memory error detector\
+==2251375== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.\
+==2251375== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info\
+==2251375== Command: ./assignment3\
+==2251375== \
+testGraph0\
+OK: 3 vertices\
+OK: 3 edges\
+OK: DFS\
+OK: BFS\
+OK: Djisktra\
+testGraph1\
+OK: 10 vertices\
+OK: 9 edges\
+OK: DFS\
+OK: BFS\
+OK: Djisktra\
+OK: 21 vertices\
+OK: 24 edges\
+OK: DFS from A\
+OK: DFS from O\
+OK: BFS from A\
+OK: BFS from D\
+OK: DFS from U\
+OK: BFS from U\
+OK: Djisktra O\
+Testing Disconnected Graph\
+OK: Six vertices\
+OK: Six edges\
+DFS from A: A B C \
+DFS from X: X Y Z \
+Unreachable from A: ERROR\
+Testing Multiple Paths\
+OK: Shortest path A->C->D = 15\
+OK: Path goes through C\
+Path from A to D: A->C->D\
+Testing Special Weights\
+OK: Path with zero weights A->B->C->D = 5\
+OK: New shortest path A->E->D = 3\
+Testing Invalid Operations\
+OK: Empty graph vertices\
+OK: Empty graph edges\
+OK: Vertex A created\
+OK: Self-loop rejected\
+OK: Duplicate edge rejected\
+OK: Original weight preserved\
+OK: Non-existent path\
+OK: Empty traversal for non-existent start\
+Testing Cyclic Graph\
+DFS on cyclic graph: A B C D \
+Shortest paths in cyclic graph:\
+  To B: cost 1 via A\
+  To C: cost 3 via B\
+  To D: cost 6 via C\
+==2251375== \
+==2251375== HEAP SUMMARY:\
+==2251375==     in use at exit: 0 bytes in 0 blocks\
+==2251375==   total heap usage: 406 allocs, 406 frees, 133,676 bytes allocated\
+==2251375== \
+==2251375== All heap blocks were freed -- no leaks are possible\
+==2251375== \
+==2251375== For lists of detected and suppressed errors, rerun with: -s\
+==2251375== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)}
